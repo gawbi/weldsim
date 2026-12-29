@@ -1,0 +1,13 @@
+# Markr AutoRAG 튜닝 설정: 문서 검색 단계만. LLM·임베딩 없이 CPU 로 돈다 (로컬 모델을 GPU 에 올리지 않는다)
+#   .venv-rag/bin/python scripts/eval_rag.py --tune : 토크나이저를 바꿔 가며 같은 질문으로 비교한다
+vectordb: []
+node_lines:
+  - node_line_name: retrieve
+    nodes:
+      - node_type: lexical_retrieval
+        strategy:
+          metrics: [retrieval_recall, retrieval_mrr, retrieval_ndcg]
+        top_k: 5
+        modules:
+          - module_type: bm25
+            bm25_tokenizer: [ko_kiwi, ko_okt, porter_stemmer, space]

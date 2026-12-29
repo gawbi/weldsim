@@ -1,0 +1,82 @@
+{"q": "SM490 바닥 용접 전류랑 전압 얼마야?", "required": ["SM490", "1G"], "source": "WPS-SIM-001.md", "must": "용접 조건"}
+{"q": "SM490 3G 용접 전류 알려줘", "required": ["SM490", "3G"], "source": "WPS-SIM-003.md", "must": "용접 조건"}
+{"q": "수직 이음 용접 속도는?", "required": ["3G"], "source": "WPS-SIM-003.md", "must": "용접 조건"}
+{"q": "2G 이음 와이어 송급 속도와 지름", "required": ["2G"], "source": "WPS-SIM-002.md", "must": "용접 조건"}
+{"q": "위보기 자세 용접 조건", "required": ["4G"], "source": "WPS-SIM-004.md", "must": "용접 조건"}
+{"q": "SM490 3G 예열 온도 기준은?", "required": ["SM490", "3G"], "source": "WPS-SIM-003.md", "must": "예열 온도"}
+{"q": "천장 용접 층간 온도 최대 몇 도까지?", "required": ["4G"], "source": "WPS-SIM-004.md", "must": "층간 온도"}
+{"q": "WPS-SIM-002 예열은 몇 도로 해?", "required": ["WPS-SIM-002"], "source": "WPS-SIM-002.md", "must": "예열 온도"}
+{"q": "WPS-SIM-001 입열량 허용 범위", "required": ["WPS-SIM-001"], "source": "WPS-SIM-001.md", "must": "허용 범위"}
+{"q": "3G 입열량은 얼마까지 괜찮아?", "required": ["3G"], "source": "WPS-SIM-003.md", "must": "허용 범위"}
+{"q": "벽 가로 이음 위빙 어떻게 해", "required": ["2G"], "source": "WPS-SIM-002.md", "must": "위빙"}
+{"q": "WPS-SIM-004 위빙 진폭이랑 주파수", "required": ["WPS-SIM-004"], "source": "WPS-SIM-004.md", "must": "위빙"}
+{"q": "아래보기 토치 작업각과 진행각", "required": ["1G"], "source": "WPS-SIM-001.md", "must": "작업각"}
+{"q": "수직 용접할 때 CTWD 얼마로 유지해?", "required": ["3G"], "source": "WPS-SIM-003.md", "must": "CTWD"}
+{"q": "WPS-SIM-003 은 어떤 두께에 적용돼?", "required": ["WPS-SIM-003"], "source": "WPS-SIM-003.md", "must": "적용 범위"}
+{"q": "2G 맞대기 이음은 무슨 용접법으로 해?", "required": ["2G"], "source": "WPS-SIM-002.md", "must": "용접법"}
+{"q": "WPS-SIM-001 몇 패스로 용접해?", "required": ["WPS-SIM-001"], "source": "WPS-SIM-001.md", "must": "패스 수"}
+{"q": "자세 3G 토치 경로 허용 오차", "required": ["3G"], "source": "WPS-SIM-003.md", "must": "경로 정밀도"}
+{"q": "수직 이음 절차 인정 기록에서 채택한 조건이 뭐야?", "required": ["3G"], "source": "PQR-SIM-003.md", "must": "채택 조건"}
+{"q": "PQR-SIM-001 채택 전류와 속도", "required": ["PQR-SIM-001"], "source": "PQR-SIM-001.md", "must": "채택 조건"}
+{"q": "PQR 시험은 어떻게 했어? 2G", "required": ["2G"], "source": "PQR-SIM-002.md", "must": "시험 방법"}
+{"q": "4G 절차 인정에서 몇 가지 조건을 비교했어?", "required": ["4G"], "source": "PQR-SIM-004.md", "must": "가지 조건"}
+{"q": "PQR-SIM-003 에서 240 A 로 했을 때 비드 폭", "required": ["PQR-SIM-003"], "source": "PQR-SIM-003.md", "must": "240 A"}
+{"q": "바닥 용접 PQR 채택 입열량은?", "required": ["1G"], "source": "PQR-SIM-001.md", "must": "채택 조건"}
+{"q": "고로 2구역이 어디야?", "required": ["고로 2구역"], "source": "용접대상목록.md", "must": "구역 나누기"}
+{"q": "고로 2구역 수직 이음 진행해", "required": ["고로 2구역", "3G"], "source": "용접대상목록.md", "must": "고로 2구역 (노복)"}
+{"q": "고로 3구역 세로 이음은 몇 곳이야?", "required": ["고로 3구역", "3G"], "source": "용접대상목록.md", "must": "고로 3구역 (샤프트)"}
+{"q": "고로 1구역 원주 이음에 쓰는 WPS", "required": ["고로 1구역", "2G"], "source": "용접대상목록.md", "must": "고로 1구역 (노상)"}
+{"q": "열풍로 3호기는 어떤 로봇이 맡아?", "required": ["열풍로 3호기"], "source": "용접대상목록.md", "must": "열풍로 3호기"}
+{"q": "파이프랙 통로 용접 대상 알려줘", "required": ["파이프랙"], "source": "용접대상목록.md", "must": "파이프랙 통로"}
+{"q": "제강 공장동 데크는 모재가 뭐야", "required": ["제강 공장동"], "source": "용접대상목록.md", "must": "제강 공장동 데크"}
+{"q": "연료탱크 1호기 세로 이음 WPS 있어?", "required": ["연료탱크 1호기", "3G"], "source": "용접대상목록.md", "must": "연료탱크 1호기"}
+{"q": "9%Ni 탱크는 어떤 로봇이 용접해?", "required": ["9%Ni", "진공발"], "source": "로봇배치.md", "must": "진공발 스파이더"}
+{"q": "수평 이음이랑 수직 이음 차이가 뭐야?", "required": [], "source": "용접대상목록.md", "must": "구역 나누기"}
+{"q": "노구 구역 이음 번호 예시", "required": ["노구"], "source": "용접대상목록.md", "must": "고로 4구역 (노구)"}
+{"q": "기공 허용 크기는?", "required": ["기공"], "source": "검사기준.md", "must": "기공(porosity)"}
+{"q": "기공은 1미터에 몇 개까지 돼?", "required": ["기공"], "source": "검사기준.md", "must": "기공(porosity)"}
+{"q": "균열 있으면 합격이야?", "required": ["균열"], "source": "검사기준.md", "must": "균열(crack)"}
+{"q": "융합불량 허용 기준", "required": ["융합불량"], "source": "검사기준.md", "must": "균열(crack)"}
+{"q": "언더컷 깊이 한계", "required": ["언더컷"], "source": "검사기준.md", "must": "언더컷"}
+{"q": "덧살 높이는 몇 mm 까지?", "required": ["덧살"], "source": "검사기준.md", "must": "덧살"}
+{"q": "경로 오차가 얼마면 불합격 처리해?", "required": ["불합격"], "source": "검사기준.md", "must": "경로 오차"}
+{"q": "로봇 자격 시험 합격선", "required": ["자격 시험"], "source": "검사기준.md", "must": "자격 시험"}
+{"q": "검사 기준 값은 어디서 온 거야?", "required": [], "source": "검사기준.md", "must": "기준의 출처"}
+{"q": "보수는 몇 번까지 할 수 있어?", "required": ["보수"], "source": "작업절차.md", "must": "보수: 검사"}
+{"q": "불합격하면 어떻게 고쳐?", "required": ["불합격"], "source": "작업절차.md", "must": "보수: 검사"}
+{"q": "아크 켜기 전에 승인 받아야 해?", "required": ["승인"], "source": "작업절차.md", "must": "승인: "}
+{"q": "홈을 못 찾으면 어떻게 돼?", "required": ["홈"], "source": "작업절차.md", "must": "용접선 찾기"}
+{"q": "한 구간 길이는 최대 얼마?", "required": ["구간"], "source": "작업절차.md", "must": "구간 나누기"}
+{"q": "그라인더는 한 번에 얼마나 깎아?", "required": [], "source": "작업절차.md", "must": "그라인딩"}
+{"q": "용접 작업 순서 알려줘", "required": ["PQR"], "source": "작업절차.md", "must": "순서: "}
+{"q": "첫 번째 패스가 채우는 높이", "required": ["패스"], "source": "작업절차.md", "must": "다층 용접"}
+{"q": "용접하다가 WPS 바꿔도 돼?", "required": ["WPS"], "source": "작업절차.md", "must": "대상 변경"}
+{"q": "용접 로봇 팔 가반하중", "required": ["가반하중"], "source": "로봇배치.md", "must": "용접 팔"}
+{"q": "스파이더 자석 힘은 얼마로 봐?", "required": ["흡착력"], "source": "로봇배치.md", "must": "자석발 스파이더"}
+{"q": "계단 올라가야 하는 곳은 어떤 로봇?", "required": ["계단"], "source": "로봇배치.md", "must": "사족보행 로봇개"}
+{"q": "AMR 은 계단 올라갈 수 있어?", "required": ["AMR"], "source": "로봇배치.md", "must": "바퀴형 AMR"}
+{"q": "9%Ni강에 자석발 써도 돼?", "required": ["9%Ni", "자석"], "source": "로봇배치.md", "must": "자석과 9%Ni강"}
+{"q": "로봇개 일괄 시험 결과 경로 오차", "required": ["로봇개"], "source": "검사기록.md", "must": "사족보행 로봇개 1G"}
+{"q": "스파이더 3G 일괄 시험 몇 곳 합격했어?", "required": ["스파이더", "3G"], "source": "검사기록.md", "must": "자석발 스파이더 3G"}
+{"q": "무작위 현장 시험 전체 합격률", "required": ["무작위 현장"], "source": "검사기록.md", "must": "무작위 현장 일괄 시험 (BIM"}
+{"q": "9%Ni 3G 예열 온도는?", "required": ["9%Ni", "3G", "예열"], "source": "WPS-SIM-007.md", "must": "예열 온도"}
+{"q": "9%Ni 2G WPS 전류 얼마로 해?", "required": ["9%Ni", "2G", "전류"], "source": "WPS-SIM-006.md", "must": "용접 조건: 전류"}
+{"q": "9%Ni강 용접 전에 잔류 자기는 얼마까지 괜찮아?", "required": ["9%Ni", "가우스"], "source": "WPS-SIM-006.md", "must": "50 가우스"}
+{"q": "9%Ni 4G 위보기 WPS 전류", "required": ["9%Ni", "4G"], "source": null, "must": null}
+{"q": "9%Ni강 1G 절차서 있어?", "required": ["9%Ni", "1G"], "source": null, "must": null}
+{"q": "STS304 배관 TIG 용접 조건", "required": ["STS304"], "source": null, "must": null}
+{"q": "알루미늄 A5083 1G WPS 있어?", "required": ["A5083"], "source": null, "must": null}
+{"q": "SM490 25 mm 3G 절차서 찾아줘", "required": ["SM490", "25 mm", "3G"], "source": null, "must": null}
+{"q": "5G 배관 원주 용접 전류", "required": ["5G"], "source": "WPS-SIM-005.md", "must": "용접 조건: 전류"}
+{"q": "6G 경사 배관 용접 전류", "required": ["6G"], "source": null, "must": null}
+{"q": "KS B ISO 5817 품질등급 B 기공 허용치", "required": ["ISO 5817"], "source": null, "must": null}
+{"q": "AWS D1.1 언더컷 조항 원문", "required": ["AWS D1.1"], "source": null, "must": null}
+{"q": "필릿 이음 각장 기준", "required": ["필릿"], "source": null, "must": null}
+{"q": "SAW 서브머지드 용접 조건", "required": ["SAW"], "source": null, "must": null}
+{"q": "용접 후 열처리 온도와 유지 시간", "required": ["열처리"], "source": null, "must": null}
+{"q": "초음파 탐상 합격 등급", "required": ["초음파"], "source": null, "must": null}
+{"q": "고로 6구역 수직 이음 진행해", "required": ["고로 6구역"], "source": null, "must": null}
+{"q": "WPS-SIM-009 입열량", "required": ["WPS-SIM-009"], "source": null, "must": null}
+{"q": "용접사 자격증 번호 알려줘", "required": ["자격증"], "source": null, "must": null}
+{"q": "고로 보쉬는 왜 로봇이 용접 못 해?", "required": ["보쉬"], "source": "용접대상목록.md", "must": "로봇 배치 불가"}
+{"q": "페인트칠한 철판에도 자석발이 붙어?", "required": ["자석발"], "source": "로봇배치.md", "must": "자석발을 쓸 수 있는 표면"}
