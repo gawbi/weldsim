@@ -3,6 +3,8 @@
 용접 협동로봇 뉴로메카 OPTi3 를 네 가지 이동 베이스에 올려, 같은 용접 작업 흐름을 돌리는 시뮬레이션입니다.
 계산 부분은 순수 파이썬(numpy)이고, 물리와 영상은 Isaac Sim 6.2 에서 실행합니다.
 
+포스코이앤씨 산학과제를 하면서 만든 시뮬레이션입니다. 같은 과제의 팀 저장소는 [Welding-Robot](https://github.com/seongbean/Welding-Robot)이고, 거기서 만든 용접선 보정 정책을 로봇개 구성에 가져다 썼습니다.
+
 ![데모 영상의 한 장면](docs/demo.gif)
 
 데모 영상(2분 7초)은 [Releases](../../releases/tag/v1.0)에 있습니다.
